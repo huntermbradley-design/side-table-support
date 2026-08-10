@@ -1,0 +1,149 @@
+/* Side Table — shared page styling.
+   Self-contained: no CDNs, no web fonts, no trackers. The privacy policy
+   claims we collect nothing, so these pages must not load anything either. */
+
+:root {
+	--wood-deep: #2a1c12;
+	--wood: #6b4a2f;
+	--cream: #f2ede4;
+	--cream-dim: #cfc5b4;
+	--ink: #2b2118;
+	--ink-soft: #5c4d3f;
+	--rule: rgba(0, 0, 0, 0.10);
+	--card: #fffdf8;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+	margin: 0;
+	background: var(--wood-deep);
+	background-image: radial-gradient(ellipse at 50% -10%, #4a3320 0%, #2a1c12 60%, #1d130c 100%);
+	color: var(--ink);
+	font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+	min-height: 100vh;
+	padding: 0 20px 64px;
+}
+
+.wrap {
+	max-width: 680px;
+	margin: 0 auto;
+}
+
+header.site {
+	text-align: center;
+	padding: 56px 0 36px;
+}
+
+header.site a.brand {
+	color: var(--cream);
+	text-decoration: none;
+	font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+	font-size: 34px;
+	line-height: 1.1;
+	letter-spacing: 0.01em;
+	display: inline-block;
+}
+
+header.site .tagline {
+	color: var(--cream-dim);
+	font-size: 15px;
+	margin-top: 10px;
+}
+
+main {
+	background: var(--card);
+	border-radius: 22px;
+	padding: 40px 34px 44px;
+	box-shadow: 0 22px 60px rgba(0, 0, 0, 0.38);
+}
+
+h1 {
+	font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+	font-size: 30px;
+	line-height: 1.2;
+	margin: 0 0 6px;
+}
+
+.updated {
+	color: var(--ink-soft);
+	font-size: 14px;
+	margin: 0 0 30px;
+}
+
+h2 {
+	font-size: 13px;
+	letter-spacing: 0.09em;
+	text-transform: uppercase;
+	color: var(--ink-soft);
+	margin: 34px 0 10px;
+	padding-top: 20px;
+	border-top: 1px solid var(--rule);
+}
+
+h2:first-of-type { border-top: none; padding-top: 0; }
+
+h3 {
+	font-size: 17px;
+	margin: 24px 0 4px;
+}
+
+p { margin: 0 0 14px; }
+
+ul { margin: 0 0 14px; padding-left: 22px; }
+li { margin-bottom: 7px; }
+
+.lede {
+	font-size: 19px;
+	line-height: 1.55;
+}
+
+a { color: #8a5a2b; }
+
+footer.site {
+	text-align: center;
+	color: var(--cream-dim);
+	font-size: 14px;
+	padding: 30px 0 0;
+}
+
+footer.site a { color: var(--cream-dim); }
+
+/* Landing page cards */
+.cards {
+	display: grid;
+	gap: 14px;
+	grid-template-columns: 1fr 1fr;
+	margin-top: 26px;
+}
+
+.cards a {
+	display: block;
+	background: var(--card);
+	border-radius: 18px;
+	padding: 22px 20px;
+	text-decoration: none;
+	color: var(--ink);
+	box-shadow: 0 14px 36px rgba(0, 0, 0, 0.32);
+}
+
+.cards a strong {
+	display: block;
+	font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+	font-size: 20px;
+	margin-bottom: 4px;
+}
+
+.cards a span {
+	color: var(--ink-soft);
+	font-size: 14px;
+}
+
+@media (max-width: 520px) {
+	main { padding: 30px 22px 34px; border-radius: 18px; }
+	h1 { font-size: 25px; }
+	.cards { grid-template-columns: 1fr; }
+	header.site { padding: 40px 0 28px; }
+}
