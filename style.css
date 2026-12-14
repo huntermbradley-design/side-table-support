@@ -102,6 +102,28 @@ li { margin-bottom: 7px; }
 
 a { color: #8a5a2b; }
 
+/* Support page: the row of links that jump to each section. Each link
+   hugs its own words and the row wraps; nothing runs the page's width. */
+.jump {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 22px 0 0;
+}
+
+.jump a {
+	font-size: 14px;
+	line-height: 1.2;
+	text-decoration: none;
+	padding: 7px 13px;
+	border: 1px solid var(--rule);
+	border-radius: 999px;
+	white-space: nowrap;
+}
+
+/* A section reached from that row lands clear of the screen's top edge. */
+h2[id] { scroll-margin-top: 16px; }
+
 footer.site {
 	text-align: center;
 	color: var(--cream-dim);
